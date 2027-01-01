@@ -1,1 +1,1 @@
-Welcome to our version control lab.
+Welcome students to our version control lab.
