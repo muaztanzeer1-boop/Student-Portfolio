@@ -1,0 +1,2 @@
+A merge conflict occurs when two branches change the same line differently.
+I resolved it by combining both changes and committing the final message.
