@@ -1,1 +1,1 @@
-Welcome to the Git lab.
+Welcome students to the Git lab.
