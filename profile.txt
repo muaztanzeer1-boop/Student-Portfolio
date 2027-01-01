@@ -1,3 +1,9 @@
 Name: Muhammad Muaz Tanzeer
 Roll Number: 2026f-bcs-002
 University: Sir Syed University of Engineering and Technology
+Department: Computer Science
+Semester: 1
+Batch: 2026F
+Section: A
+Course: Applications of Information and Communication Technologies (CS-129L)
+Lab: 12 - Git and GitHub
